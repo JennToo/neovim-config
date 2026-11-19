@@ -12,7 +12,10 @@ vim.pack.add({
     'https://github.com/junegunn/vim-easy-align',
     'https://github.com/dknaack/qf-diagnostics.nvim',
     'https://github.com/nvim-treesitter/nvim-treesitter',
+    "https://github.com/Julian/lean.nvim",
 })
+
+vim.g.lean_config = { mappings = true }
 
 vim.opt.termguicolors = true
 vim.opt.clipboard = "unnamedplus"
